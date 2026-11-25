@@ -23,7 +23,7 @@
 ```typescript
 const asistink: Developer = {
   name:      "Asistink",
-  role:      "Frontend or full-stack engineer",
+  role:      "Backend or full-stack engineer",
   location:  "yogyakarta city",
   currently: "building in public",
   stack:     ["Jupyter Notebook", "TypeScript", "Dart", "JavaScript", "Python", "Golang"],
