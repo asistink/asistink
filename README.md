@@ -1,18 +1,17 @@
 <div align="center">
 
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=asistink&theme=neon&role=Backend%20or%20full-stack%20engineer&location=yogyakarta%20city&v=readme-reference-2" width="100%" alt="Asistink profile banner" />
+<img src="https://www.gitskins.com/api/readme-reference/hero?username=asistink&theme=neon&role=Full-Stack%2C+Backend+%26+AI%2FML+Engineer&location=Yogyakarta%2C+Indonesia+%28%40ugm%29&v=readme-reference-2" width="100%" alt="Asistink profile banner" />
 
 <br/>
 
-<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Backend%20or%20full-stack%20engineer;Learnin';Building%20with%20Jupyter%20Notebook%20%C2%B7%20TypeScript%20%C2%B7%20Dart;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=24&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=60&lines=Full-Stack%2C+Backend+%26+AI%2FML+Engineer%3BLearnin%27+%C2%B7+Building+reliable+systems%3BTypeScript+%C2%B7+Next.js+%C2%B7+Go+%C2%B7+Python+%C2%B7+Flutter+%C2%B7+PyTorch" alt="Role and tech stack typing banner" /></a>
 
 <br/>
 
-<a href="https://github.com/asistink"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/3_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="3 followers" />
+<a href="https://github.com/asistink"><img src="https://img.shields.io/badge/GitHub-asistink-181717?style=for-the-badge&logo=github&labelColor=0d1117" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/abdul-hamid-awaludin-ardiansyah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" /></a>
+<img src="https://img.shields.io/badge/Affiliation-%40ugm-00FFA3?style=for-the-badge&labelColor=0d1117" alt="Affiliation @ugm" />
+<img src="https://img.shields.io/badge/Location-Yogyakarta%2C%20ID-7DF9FF?style=for-the-badge&labelColor=0d1117" alt="Location Yogyakarta" />
 
 </div>
 
@@ -21,19 +20,25 @@
 ## ⚡ whoami
 
 ```typescript
-const asistink: Developer = {
-  name:      "Asistink",
-  role:      "Backend or full-stack engineer",
-  location:  "yogyakarta city",
-  currently: "building in public",
-  stack:     ["Jupyter Notebook", "TypeScript", "Dart", "JavaScript", "Python", "Golang"],
-  mantra:    "Make anything crossed my mind and regret later on",
+const asistink = {
+  name:        "Asistink",
+  role:        "Full-Stack, Backend & AI/ML Engineer",
+  affiliation: "@ugm",
+  location:    "Yogyakarta, Indonesia",
+  status:      "Learnin'",
+  stack: [
+    "TypeScript",
+    "Next.js",
+    "Go",
+    "Python",
+    "Flutter",
+    "PostgreSQL",
+    "Prisma",
+    "PyTorch",
+    "Docker",
+  ],
 };
 ```
-
-> Learnin'
-> 
-
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=asistink&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
@@ -41,13 +46,21 @@ const asistink: Developer = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=jupyter%2Ctypescript%2Cdart%2Cjavascript%2Cpython%2Chtml%2Cgo%2Ccpp&perline=8&theme=dark" alt="Tech stack" />
+<img src="https://skillicons.dev/icons?i=ts,nextjs,go,py,flutter,postgres,prisma,pytorch,docker&perline=9&theme=dark" alt="Tech stack" />
 
 <br/><br/>
 
-**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
+**Full-Stack &nbsp;·&nbsp; Backend Systems &nbsp;·&nbsp; AI / ML &nbsp;·&nbsp; Containers**
 
-<img src="https://img.shields.io/badge/Jupyter_Notebook-DA5B0B?style=for-the-badge&amp;labelColor=0d1117" alt="Jupyter Notebook" /> <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;labelColor=0d1117" alt="TypeScript" /> <img src="https://img.shields.io/badge/Dart-00B4AB?style=for-the-badge&amp;labelColor=0d1117" alt="Dart" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/Python-3572A5?style=for-the-badge&amp;labelColor=0d1117" alt="Python" /> <img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;labelColor=0d1117" alt="Go" /> <img src="https://img.shields.io/badge/C%2B%2B-f34b7d?style=for-the-badge&amp;labelColor=0d1117" alt="C++" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0d1117" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=0d1117" alt="Next.js" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white&labelColor=0d1117" alt="Go" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=0d1117" alt="Python" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white&labelColor=0d1117" alt="Flutter" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=0d1117" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white&labelColor=0d1117" alt="Prisma" />
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white&labelColor=0d1117" alt="PyTorch" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=0d1117" alt="Docker" />
 
 </div>
 
@@ -57,50 +70,32 @@ const asistink: Developer = {
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
-**dytec**
+### [SIAKAD](https://github.com/asistink/SIAKAD)
+Academic Information System built with **Next.js**, **Prisma ORM**, and **PostgreSQL**. Implements stateless JWT authentication with instant token revocation, Bcrypt password hashing, multi-actor RBAC (Admin, Kaprodi, Mutu, Lecturer, Student), CPL/CPMK outcome evaluation, bulk Excel import, and PDF grade distribution reports.
 
-A featured build from this profile.
-
-`Python` · `0 stars`
-
-<a href="https://github.com/asistink/dytec"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-**Indekskos**
-
-A featured build from this profile.
-
-`Dart` · `0 stars`
-
-<a href="https://github.com/asistink/Indekskos"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+`TypeScript` · `Next.js` · `Prisma` · `PostgreSQL` · `Docker`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
-**internshipWeb**
+### [Indekskos](https://github.com/asistink/Indekskos)
+Client-server boarding house search and management platform pairing a **Flutter** mobile app with a layered **Go** (`chi`, `pgx`/`sqlx`, JWT) REST API and **PostgreSQL**. Features multi-parameter search scoring, photo reviews, owner verification workflows, and interactive map integration.
 
-A featured build from this profile.
-
-`Python` · `0 stars`
-
-<a href="https://github.com/asistink/internshipWeb"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+`Go` · `Flutter` · `PostgreSQL` · `Docker`
 
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td width="100%" valign="top">
 
-**PanenMas**
+### [PuisiCollector](https://github.com/asistink/PuisiCollector)
+Lightweight monolithic web platform for publishing and curating poetry with zero external dependencies, built solely on **Python** Standard Library (`http.server`, `sqlite3`) and Vanilla JS. Uses single-path routing, PBKDF2-HMAC-SHA256 hashing, and stateful `HttpOnly` cookie sessions.
 
-A featured build from this profile.
-
-`JavaScript` · `0 stars`
-
-<a href="https://github.com/asistink/PanenMas"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+`Python` · `SQLite3` · `Zero External Dependencies`
 
 </td>
 </tr>
@@ -108,46 +103,23 @@ A featured build from this profile.
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=asistink&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=asistink&show_icons=true&hide_border=true&title_color=7df9ff&icon_color=00ffa3&text_color=c9d4e0&bg_color=0d1117" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asistink&layout=compact&hide_border=true&langs_count=8&title_color=7df9ff&text_color=c9d4e0&bg_color=0d1117" alt="Top languages" />
-
-<br/>
-
-<img src="https://www.gitskins.com/api/section/heatmap?username=asistink&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+<img src="https://www.gitskins.com/api/section/heatmap?username=asistink&theme=neon&style=aura" width="100%" alt="Contribution activity heatmap" />
 
 </div>
 
 <div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=asistink&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=asistink&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F145694307%3Fu%3Dad7f8d7aa5c394b9cdc3488a5eef0016cdf6e2cd%26v%3D4" alt="asistink heatmap visual" />
-</p>
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=asistink&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
-## 🏆 Beyond the Code
-
-* 🧠 **Profile signal:** 113 contributions in the last year
-* 🚀 **Builder energy:** 17 public repositories
-* ⭐ **Community signal:** 0 stars across featured work
-* 🗣️ **Open to:** Anything interesting even if its impossible lets figure it out
-
-<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=asistink&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
-
 <div align="center">
 
-## 🤝 Let's Build Something I Think
+## 🤝 Connect
 
-Ideas Without Action Is Just Wasting Time Fighting Your Own Mind.
+Open to technical collaboration across backend architecture, full-stack web/mobile systems, and applied AI/ML.
 
-<a href="https://github.com/asistink"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
-
-<br/><br/>
-
-***⭐ From [Asistink](https://github.com/asistink) · built with code, AI & a little chaos 😈***
+<a href="https://github.com/asistink"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&labelColor=0d1117" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/abdul-hamid-awaludin-ardiansyah"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&labelColor=0d1117" alt="LinkedIn" /></a>
 
 </div>
